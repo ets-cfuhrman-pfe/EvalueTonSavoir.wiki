@@ -16,6 +16,7 @@ Ce projet utilise les bibliothèques suivantes :
 * `bcrypt` pour hasher les mots de passe
 * `mongodb` pour se connecter à la base de données
 * `nodemailer` pour envoyer des e-mails
+* `jsonwebtoken` pour la création de sessions utilisateurs
 
 ## Docker
 
@@ -30,6 +31,9 @@ Serveur principal avec des routes HTTP.
 ### socket.js
 
 Ce fichier configure la connexion entre les clients pour une session de quiz.
+
+## Fichier pour tester l'API
+[EvalueTonSavoir.postman_collection.json](https://github.com/louis-antoine-etsmtl/EvalueTonSavoir/files/14315172/EvalueTonSavoir.postman_collection.json)
 
 ## Routes
 
