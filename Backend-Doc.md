@@ -32,9 +32,6 @@ Serveur principal avec des routes HTTP.
 
 Ce fichier configure la connexion entre les clients pour une session de quiz.
 
-## Fichier pour tester l'API
-[EvalueTonSavoir.postman_collection.json](https://github.com/louis-antoine-etsmtl/EvalueTonSavoir/files/14315172/EvalueTonSavoir.postman_collection.json)
-
 ## Routes
 
 ### **SOCKET** `create-room` Permet au professeur de créer une salle à partir d'un quiz
