@@ -17,6 +17,10 @@ Ce projet utilise les bibliothèques suivantes :
 * `mongodb` pour se connecter à la base de données
 * `nodemailer` pour envoyer des e-mails
 * `jsonwebtoken` pour la création de sessions utilisateurs
+* `multer` ?
+* `jest` pour les tests
+* `nodemon` pour les tests
+* `supertest` pour les tests
 
 ## Docker
 
@@ -32,19 +36,24 @@ Serveur principal avec des routes HTTP.
 
 Ce fichier configure la connexion entre les clients pour une session de quiz.
 
-## Routes
+## Routes API
 
-### **SOCKET** `create-room` Permet au professeur de créer une salle à partir d'un quiz
+Vous pouvez consulter toutes les routes utilisables du backend ici : https://documenter.getpostman.com/view/32663805/2sA2rCU28v
+
+## Routes Socket
+> Cette section de la documentation est encore en création, il se peut qu'elle soit inexacte.
+
+### SOCKET `create-room` - Permet au professeur de créer une salle à partir d'un quiz
 
 #### Paramètres
 
-* `sentRoomName` le nom voulu pour la salle 
+* `sentRoomName` : le nom souhaité pour la salle
 
 #### Retour
 
-* Créer uen salle et confirme
+* Crée une salle et confirme
 
-### **SOCKET** `join-room` Permet à un étudiant de joindre une salle avec son username et le numéro de la salle
+### SOCKET `join-room` - Permet à un étudiant de rejoindre une salle avec son username et le numéro de la salle
 
 #### Paramètres
 
@@ -55,29 +64,29 @@ Ce fichier configure la connexion entre les clients pour une session de quiz.
 
 * Ajoute l'étudiant à la salle et confirme
 
-### **SOCKET** `next-question` Changer la question affiché dans la salle (sert aussi à partir le quiz au rythme du prof????)
+### SOCKET `next-question` -  Change la question affichée dans la salle (sert aussi à démarrer le quiz au rythme du professeur?)
 
 #### Paramètres
 
 * `roomName` 
-* `question` ? la question live??
+* `question` : la question en direct?
 
 #### Retour
 
-* prochaine question
+* Prochaine question
 
-### **SOCKET** `launch-student-mode` Permet de lancer le quiz au rythme de l'étudiant
+### SOCKET `launch-student-mode` - Permet de lancer le quiz au rythme de l'étudiant
 
 #### Paramètres
 
 * `roomName` 
-* `questions` liste de questions
+* `questions` : liste de questions
 
 #### Retour
 
-* retourne la premiere question
+* Retourne la liste des questions aux étudiants
 
-### **SOCKET** `end-quiz` Permet d'envoyer à tous que le quiz est terminé
+### SOCKET `end-quiz` - Permet d'envoyer à tous que le quiz est terminé
 
 #### Paramètres
 
@@ -85,9 +94,9 @@ Ce fichier configure la connexion entre les clients pour une session de quiz.
 
 #### Retour
 
-* envoie à tous que le quiz est fini
+* Envoie à tous que le quiz est fini
 
-### **SOCKET** `message` ?
+### SOCKET `message` - ?
 
 #### Paramètres
 
@@ -97,7 +106,7 @@ Ce fichier configure la connexion entre les clients pour une session de quiz.
 
 * rien? Affiche data dans la console
 
-### **SOCKET** `disconnect` Permet à un étudiant de ce déconnecter de la salle et de libérer une place dans la salle
+### SOCKET `disconnect` - Permet à un étudiant de se déconnecter de la salle et de libérer une place dans la salle
 
 #### Paramètres
 
@@ -105,9 +114,9 @@ Ce fichier configure la connexion entre les clients pour une session de quiz.
 
 #### Retour
 
-* envoie à tous qu'un utilisateur c'est déconnecté avec so `socket.id`
+* Envoie à tous qu'un utilisateur s'est déconnecté avec son `socket.id`
 
-### **SOCKET** `submit-answer` Permet à un étudiant de soumettre une réponsse au quiz
+### SOCKET `submit-answer` - Permet à un étudiant de soumettre une réponse au quiz
 
 #### Paramètres
 
@@ -118,4 +127,4 @@ Ce fichier configure la connexion entre les clients pour une session de quiz.
 
 #### Retour
 
-* envoie à tous la réponsse ainsi que `roomName`, `username`, `answer`, `idQuestion`
+* Envoie à tous la réponse ainsi que `roomName`, `username`, `answer`, `idQuestion`
