@@ -31,6 +31,8 @@ docker run \
 
 ## Démarrage du Backend
 
+> NOTE: IL FAUT AVOIR MONGODB INSTALLE
+
 1. **Téléchargement et Installation de Node JS :** Assurez-vous d'avoir Node JS installé en téléchargeant la dernière version depuis [https://nodejs.org/en](https://nodejs.org/en).
 
 2. **Clonage du Repo GitHub :** Utilisez la commande suivante pour cloner le référentiel GitHub :
