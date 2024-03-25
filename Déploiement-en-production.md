@@ -78,7 +78,7 @@ services:
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
     environment:
-      - WATCHTOWER_SCHEDULE=0 0 4 * * *
+      - WATCHTOWER_SCHEDULE=0 0 4 * * * # run every 4 hours
       - TZ=Canada/Toronto
       - WATCHTOWER_CLEANUP="true"
       - WATCHTOWER_DEBUG="true"
