@@ -65,7 +65,9 @@ services:
 
 2. Exécutez la commande suivante pour démarrer la base de donnée :
 ```
-docker run -d -p 27017:27017 --name mongodb mongo
+docker run -d -p 27017:27017 \
+--name mongodb mongo
+-restart unless-stopped \
 ```
 
 2. Exécutez la commande suivante pour démarrer le backend :+1: 
@@ -79,6 +81,7 @@ docker run -d -p 3001:3001 \
 -e EMAIL_PSW="monmotdepasse" \
 -e JWT_SECRET="monsecretJWT" \
 -e FRONTEND_URL="http://localhost:3001" \
+-restart unless-stopped \
 evaluetonsavoir/ets-pfe042-evaluetonsavoir-backend
 ```
 
@@ -87,6 +90,7 @@ evaluetonsavoir/ets-pfe042-evaluetonsavoir-backend
 docker run -d -p 3000:3000 \
 -e VITE_BACKEND_URL="http://localhost:3000" \
 -e VITE_AZURE_BACKEND_URL="http://azurebackend:4400" \
+-restart unless-stopped \
 evaluetonsavoir/ets-pfe042-evaluetonsavoir-frontend
 ```
 
