@@ -83,6 +83,7 @@ services:
       - WATCHTOWER_CLEANUP="true"
       - WATCHTOWER_DEBUG="true"
     restart: unless-stopped
+
   nginx:
 ...
 ```
