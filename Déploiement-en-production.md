@@ -2,17 +2,9 @@
 
 Ce document fournit des instructions sur la configuration et le déploiement du projet "Evaluetonsavoir". Le projet se compose d'un backend et d'un frontend, qui sont conteneurisés et peuvent être déployés via Docker.
 
-# Backend
+Le backend du projet est disponible à l'image Docker suivante : [evaluetonsavoir/ets-pfe042-evaluetonsavoir-backend](https://hub.docker.com/repository/docker/evaluetonsavoir/ets-pfe042-evaluetonsavoir-backend/general)
 
-Le backend du projet est disponible à l'image Docker suivante :
-
-Image Docker: [evaluetonsavoir/ets-pfe042-evaluetonsavoir-backend](https://hub.docker.com/repository/docker/evaluetonsavoir/ets-pfe042-evaluetonsavoir-backend/general)
-
-# Frontend
-
-Le frontend du projet est disponible à l'image Docker suivante :
-
-Image Docker: [evaluetonsavoir/ets-pfe042-evaluetonsavoir-frontend](https://hub.docker.com/repository/docker/evaluetonsavoir/ets-pfe042-evaluetonsavoir-frontend/general)
+Le frontend du projet est disponible à l'image Docker suivante : [evaluetonsavoir/ets-pfe042-evaluetonsavoir-frontend](https://hub.docker.com/repository/docker/evaluetonsavoir/ets-pfe042-evaluetonsavoir-frontend/general)
 
 # Déploiement Docker Compose (recommandé)
 
