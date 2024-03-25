@@ -35,7 +35,7 @@ services:
       - JWT_SECRET=monsecretJWT
       - FRONTEND_URL=http://localhost:3001
     depends_on:
-      - mongo
+      - evalsa_mongo
 
   evalsa_frontend:
     image: evaluetonsavoir/ets-pfe042-evaluetonsavoir-frontend
