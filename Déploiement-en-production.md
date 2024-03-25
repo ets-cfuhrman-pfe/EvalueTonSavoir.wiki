@@ -36,6 +36,7 @@ services:
       - FRONTEND_URL=http://localhost:3001
     depends_on:
       - evalsa_mongo
+    restart: unless-stopped
 
   evalsa_frontend:
     image: evaluetonsavoir/ets-pfe042-evaluetonsavoir-frontend
@@ -45,6 +46,7 @@ services:
     environment:
       - VITE_BACKEND_URL=http://localhost:3000
       - VITE_AZURE_BACKEND_URL=http://azurebackend:4400
+    restart: unless-stopped
 
   evalsa_mongo:
     image: mongo
@@ -53,6 +55,7 @@ services:
       - "27017:27017"
     volumes:
       - mongodb_data:/data/db
+    restart: unless-stopped
 
 ```
 
