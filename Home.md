@@ -4,7 +4,7 @@ EvalueTonSavoir est une plateforme open source et auto-hébergée qui poursuit l
 
 ## Liens rapides
 
-| [[Documentation backend|Backend-Doc]] | [[Documentation frontend|Frontend-Doc]] |
+| [[Documentation backend|Doc-Backend]] | [[Documentation frontend|Doc-Frontend]] |
 
 | [[Developpement|Déploiement-Développement-Local]] | [[Déploiement|Déploiement-en-production]] | [[Configurations (variables d'environnement)|Configurations]] |
 
