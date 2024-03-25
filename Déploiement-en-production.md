@@ -26,16 +26,16 @@ services:
     image: evaluetonsavoir/ets-pfe042-evaluetonsavoir-backend
     container_name: evalsa_backend
     ports:
-      - "3001:3001"
+      - "4400:4400"
     environment:
-      - PORT=3001
+      - PORT=4400
       - MONGO_URI=mongodb://localhost:27017/ma_base_de_donnees
       - MONGO_DATABASE=mon_application_db
       - EMAIL_SERVICE=gmail
       - SENDER_EMAIL=monadresse@gmail.com
       - EMAIL_PSW=monmotdepasse
       - JWT_SECRET=monsecretJWT
-      - FRONTEND_URL=http://localhost:3001
+      - FRONTEND_URL=http://localhost:5173
     depends_on:
       - evalsa_mongo
     restart: unless-stopped
@@ -44,9 +44,9 @@ services:
     image: evaluetonsavoir/ets-pfe042-evaluetonsavoir-frontend
     container_name: evalsa_frontend
     ports:
-      - "3000:3000"
+      - "5173:5173"
     environment:
-      - VITE_BACKEND_URL=http://localhost:3000
+      - VITE_BACKEND_URL=http://localhost:4400
       - VITE_AZURE_BACKEND_URL=http://azurebackend:4400
     restart: unless-stopped
 
