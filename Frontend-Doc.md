@@ -2,44 +2,20 @@
 
 Ce projet représente une interface utilisateur React pour notre application.
 
-## GIFT text format render (source code)
+## GIFT text format render (code source)
 
-The original code has been developed to create a VS extension to support GIFT text format.
+Le code original a été développé pour créer une extension VS afin de prendre en charge le format de texte GIFT.
 
-The code can be found here: [https://codesandbox.io/s/gift-templates-iny09](https://codesandbox.io/s/gift-templates-iny09)
+Le code peut être trouvé ici: [https://codesandbox.io/s/gift-templates-iny09](https://codesandbox.io/s/gift-templates-iny09)
 
-We decided to reuse this code because it provides a preview close to how looks like quizzes in Moodle. Which is a well-known platform at École de technologie supérieure (ÉTS).
+Nous avons décidé de réutiliser ce code car il fournit un aperçu proche de ce à quoi ressemblent les quiz dans Moodle. Ce qui est une plateforme bien connue à l'École de technologie supérieure (ÉTS).
 
-In order to reuse the code, we had to install the following NPM packages:
+Pour réutiliser le code, nous avons dû installer les packages NPM suivants:
 
--   [katex](https://www.npmjs.com/package/katex) : A fast, easy-to-use JavaScript library for TeX math rendering on the web.
--   [marked](https://www.npmjs.com/package/marked) : A markdown parser and compiler. Built for speed.
--   [nanoid](https://www.npmjs.com/package/nanoid) : A tiny (108 bytes), secure, URL-friendly, unique string ID generator for JavaScript.
--   [gift-pegjs](https://www.npmjs.com/package/gift-pegjs) : A GIFT parser for JavaScript using PEG.js.
--   [@types/katex](https://www.npmjs.com/package/@types/katex) : TypeScript definitions for katex.
--   [@types/marked](https://www.npmjs.com/package/@types/marked) : TypeScript definitions for marked.
--   [@types/nanoid](https://www.npmjs.com/package/@types/nanoid) : TypeScript definitions for nanoid.
-
-## Dossiers
-
-* `public` : Contient les ressources et images pour le projet.
-* `rapport` : Contient la documentation complète du projet ainsi que des documents pour les PFE.
-* `src`
-* `src\components` : Comprend des composants réutilisables sur les pages.
-* `src\pages` : Contient les pages principales du projet.
-* `src\services` : Inclut des utilitaires pour le projet.
-* `src\Types` : Modèles de quiz pour différentes parties du quiz.
-
-## Fonctions Principales
-
-### App.js
-
-Il s'agit de la page principale de l'application, servant de commutateur entre les modes enseignant et étudiant.
-
-### \services\WebsocketService.tsx
-
-Ce fichier gère tout le trafic WebSocket.
-
-### \services\ApiService.tsx
-
-Ce fichier gère tout le trafic API entre le frontend et le backend. Il fait aussi la gestion de la session utilisateur en sauvegardant le token JWT et en l'envoyant au besoin avec les appels API.
+-   [katex](https://www.npmjs.com/package/katex) : Une bibliothèque JavaScript rapide et facile à utiliser pour le rendu mathématique TeX sur le web.
+-   [marked](https://www.npmjs.com/package/marked) : Un analyseur syntaxique et un compilateur de markdown. Construit pour la vitesse.
+-   [nanoid](https://www.npmjs.com/package/nanoid) : Un générateur d'identifiants de chaîne unique, sécurisé, convivial pour les URL et minuscule (108 octets) pour JavaScript.
+-   [gift-pegjs](https://www.npmjs.com/package/gift-pegjs) : Un analyseur GIFT pour JavaScript utilisant PEG.js.
+-   [@types/katex](https://www.npmjs.com/package/@types/katex) : Définitions TypeScript pour katex.
+-   [@types/marked](https://www.npmjs.com/package/@types/marked) : Définitions TypeScript pour marked.
+-   [@types/nanoid](https://www.npmjs.com/package/@types/nanoid) : Définitions TypeScript pour nanoid.
