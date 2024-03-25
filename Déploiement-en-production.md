@@ -39,7 +39,7 @@ services:
       - "5173:5173"
     environment:
       - VITE_BACKEND_URL=http://localhost:4400
-      - VITE_AZURE_BACKEND_URL=http://azurebackend:4400
+      - VITE_AZURE_BACKEND_URL=http://localhost:4400
     restart: unless-stopped
 
   evalsa_mongo:
