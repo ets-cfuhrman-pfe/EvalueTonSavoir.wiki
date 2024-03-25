@@ -2,6 +2,13 @@
 
 EvalueTonSavoir est une plateforme open source et auto-hébergée qui poursuit le développement du code provenant de https://github.com/ETS-PFE004-Plateforme-sondage-minitest. Cette plateforme minimaliste est conçue comme un outil d'apprentissage et d'enseignement, offrant une solution simple et efficace pour la création de quiz utilisant le format GIFT, similaire à Moodle.
 
+## Liens rapides
+
+| [[Documentation backend|Backend-Doc]] | [[Documentation frontend|Frontend-Doc]] |
+
+| [[Developpement|Déploiement-Développement-Local]] | [[Déploiement|Déploiement-en-production]] | [[Configurations (variables d'environnement)|Configurations]] |
+
+
 ## Fonctionnalités clés
 
 * Open Source et Auto-hébergé : Possédez et contrôlez vos données en déployant la plateforme sur votre propre infrastructure.
