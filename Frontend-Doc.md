@@ -2,10 +2,6 @@
 
 Ce projet représente une interface utilisateur React pour notre application.
 
-## Docker
-
-Actuellement, aucun conteneur Docker n'est disponible.
-
 ## GIFT text format render (source code)
 
 The original code has been developed to create a VS extension to support GIFT text format.
