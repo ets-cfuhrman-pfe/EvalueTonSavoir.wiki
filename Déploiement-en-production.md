@@ -16,6 +16,8 @@ Image Docker: [evaluetonsavoir/ets-pfe042-evaluetonsavoir-frontend](https://hub.
 
 # Déploiement Docker Compose (recommandé)
 
+Cette section de la documentation présente le déploiement recommandé à l'aide d'un fichier `docker-compose`. Les configurations présentées ici vous permettent de déployer les composants nécessaires pour exécuter l'application Evalue Ton Savoir.
+
 ```
 version: '3.8'
 
@@ -58,6 +60,41 @@ services:
     restart: unless-stopped
 
 ```
+
+Nous recommandons d'ajouter les conteneurs suivants au fichier `docker-compose` pour garantir le bon fonctionnement du serveur et pour prendre en charge le pipeline CI/CD :
+
+- Watchtower : ce conteneur permet de mettre à jour automatiquement les images des autres conteneurs, assurant ainsi que l'application est toujours à jour et intégrant un processus de déploiement automatique pour le pipeline CI/CD.
+
+- Nginx : ce conteneur est utilisé pour gérer les requêtes entrantes et pour assurer une connexion sécurisée via HTTPS.
+
+Voici un exemple de configuration dans le fichier docker-compose.yml :
+```
+version: '3.8'
+
+services:
+  watchtower:
+    image: containrrr/watchtower
+    container_name: watchtower
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    environment:
+      - WATCHTOWER_SCHEDULE=0 0 4 * * *
+      - TZ=Canada/Toronto
+      - WATCHTOWER_CLEANUP="true"
+      - WATCHTOWER_DEBUG="true"
+    restart: unless-stopped
+  nginx:
+...
+```
+
+
+
+
+
+
+
+
+
 
 # Déploiement Docker CLI
 
