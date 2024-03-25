@@ -70,7 +70,7 @@ docker run -d -p 27017:27017 \
 -restart unless-stopped \
 ```
 
-2. Exécutez la commande suivante pour démarrer le backend :+1: 
+2. Exécutez la commande suivante pour démarrer le backend : 
 ```
 docker run -d -p 3001:3001 \
 -e PORT=3001 \
