@@ -87,6 +87,10 @@ services:
 ...
 ```
 
+ ⚠️ AVERTISSEMENT : si vous utilisez nginx, n'oubliez pas d'ajouter votre fichier de configuration. Voici un fichier de configuration en exemple : 
+```
+...
+```
 
 
 
