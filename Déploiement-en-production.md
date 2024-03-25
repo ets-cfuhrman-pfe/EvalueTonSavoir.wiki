@@ -18,7 +18,7 @@ Image Docker: [evaluetonsavoir/ets-pfe042-evaluetonsavoir-frontend](https://hub.
 
 Cette section de la documentation présente le déploiement recommandé à l'aide d'un fichier `docker-compose`. Les configurations présentées ici vous permettent de déployer les composants nécessaires pour exécuter l'application Evalue Ton Savoir.
 
-```
+```yaml
 version: '3.8'
 
 services:
@@ -68,7 +68,7 @@ Nous recommandons d'ajouter les conteneurs suivants au fichier `docker-compose` 
 - Nginx : ce conteneur est utilisé pour gérer les requêtes entrantes et pour assurer une connexion sécurisée via HTTPS.
 
 Voici un exemple de configuration dans le fichier docker-compose.yml :
-```
+```yaml
 version: '3.8'
 
 services:
