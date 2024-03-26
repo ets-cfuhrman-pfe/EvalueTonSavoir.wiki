@@ -36,7 +36,7 @@ services:
     image: evaluetonsavoir/ets-pfe042-evaluetonsavoir-frontend
     container_name: evalsa_frontend
     ports:
-      - "5173:5173"
+      - "80:80" # le port exposé à l'intérieur de l'app est 80
     environment:
       - VITE_BACKEND_URL=http://localhost:4400
       - VITE_AZURE_BACKEND_URL=http://localhost:4400
