@@ -113,7 +113,7 @@ chmod +x ~/.docker/cli-plugins/docker-compose
 
 To verify that the installation was successful, you can run:
 ```
-docker-compose --version
+docker compose version
 ```
 
 
