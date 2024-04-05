@@ -130,27 +130,14 @@ Then move into the directory:
 cd ~/EvalueTonSavoir
 ```
 
-create a `docker-compose.yaml` file
+create a `docker-compose.yaml` file from the github repository
 ```
-touch docker-compose.yaml
+curl -SL https://raw.githubusercontent.com/louis-antoine-etsmtl/EvalueTonSavoir/creation-image/docker-compose.yaml -o docker-compose.yaml
 ```
-
-The folowing content tells docker to go get the script directly from github and execute it. Paste the following in the file.
-```
-version: "3.8"
-
-services:
-  my-service:
-    build: https://github.com/louis-antoine-etsmtl/EvalueTonSavoir.git
-    ports: 
-      - "80:80"
-```
-
-Save the file.
 
 With the docker-compose.yml file in place, you can now execute Docker Compose to bring your environment up.
 ```
-docker compose up -d
+sudo docker compose up -d
 ```
 
 ## Conclusion
