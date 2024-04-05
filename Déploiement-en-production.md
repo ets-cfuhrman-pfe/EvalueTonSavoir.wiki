@@ -136,6 +136,9 @@ Créez un fichier `docker-compose.yaml` à partir du dépôt GitHub :
 curl -SL https://raw.githubusercontent.com/louis-antoine-etsmtl/EvalueTonSavoir/main/docker-compose.yaml -o docker-compose.yaml
 ```
 
+> [!INFO]
+> Avant de continuer, veuillez noter qu'il est crucial de mettre à jour les variables d'environnement dans le script, car les valeurs actuelles sont des modèles génériques. Assurez-vous de personnaliser ces variables selon les besoins spécifiques de votre environnement avant d'exécuter le script.
+
 Avec le fichier docker-compose.yml en place, vous pouvez maintenant exécuter Docker Compose pour démarrer votre environnement :
 ```
 sudo docker compose up -d
