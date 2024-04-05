@@ -122,56 +122,42 @@ docker-compose --version
 ```
 
 
+## Step 3 - Add our project
+
+
+Start off by creating a new directory in your home folder:
+```
+mkdir ~/EvalueTonSavoir
 ```
 
+Then move into the directory:
+```
+cd ~/EvalueTonSavoir
 ```
 
-
+create a `docker-compose.yaml` file
+```
+touch docker-compose.yaml
 ```
 
+The folowing content tells docker to go get the script directly from github and execute it. Paste the following in the file.
+```
+version: "3.8"
+
+services:
+  my-service:
+    build: https://github.com/louis-antoine-etsmtl/EvalueTonSavoir.git
+    ports: 
+      - "80:80"
 ```
 
+Save the file.
 
+With the docker-compose.yml file in place, you can now execute Docker Compose to bring your environment up.
+```
+docker compose up -d
 ```
 
-```
+## Conclusion
 
-
-```
-
-```
-
-
-```
-
-```
-
-
-```
-
-```
-
-
-```
-
-```
-
-
-```
-
-```
-
-
-```
-
-```
-
-
-```
-
-```
-
-
-```
-
-```
+You now have EvalueTonSavoir running on your server!
