@@ -1,62 +1,63 @@
 
 ## Introduction
 
-We chose to run this application with Docker because it simplifies the process of managing application processes.
+Nous avons choisi d'exécuter cette application avec Docker car cela simplifie le processus de gestion des processus d'application.
 
-## Prerequisites
+## Prérequis
 
-The STI gave us a server with the folowing specs: 
+Les STI nous a fourni un serveur avec les spécifications suivantes :
+
 - Ubuntu 22.04 LTS
-- CPU : 4 cores
-- RAM : 8 Gb
-- HDD : 100 Gb
+- CPU : 4 cœurs
+- RAM : 8 Go
+- HDD : 100 Go
 
-The STI already did the initial setup of the machine following their standards de mise en place d’un serveur pour assurer la bonne maintenance et sécurité au sein de notre infrastructure. This configuration includes a non-root user.
+Les STI ont déjà effectué la configuration initiale de la machine selon leurs normes de mise en place d'un serveur pour assurer la bonne maintenance et sécurité au sein de leur infrastructure. Cette configuration inclut un utilisateur non root.
 
-You will also need a Docker Hub account, or you can just create a PR on the main project and it will be automaticaly deployed.
+Vous aurez également besoin d'un compte Docker Hub, ou vous pouvez simplement créer une PR sur le projet principal et elle sera déployée automatiquement.
 
-## Step 1 - installing Docker
+## Étape 1 - Installation de Docker
 
-Ce connecter avec les creds de l'ETS:
+Connectez-vous avec les informations d'identification de l'ETS :
 ```
 ssh <email>@<IP>
 ```
 
-First, update your existing list of packages:
+Tout d'abord, mettez à jour votre liste existante de packages :
 ```
 sudo apt update
 ```
 
-Next, install a few prerequisite packages which let apt use packages over HTTPS:
+Ensuite, installez quelques packages prérequis qui permettent à apt d'utiliser des packages via HTTPS :
 > [!WARNING]
-> If you see the following error, STOP. Contact STI to fix the issue.
+> Si vous voyez l'erreur suivante, ARRÊTEZ. Contactez les STI pour résoudre le problème.
 > Waiting for cache lock: Could not get lock /var/lib/dpkg/lock-frontend. It is held by process 10703 (apt)
 ```
 sudo apt install apt-transport-https ca-certificates curl software-properties-common
 ```
 
-Then add the GPG key for the official Docker repository to your system:
+Ajoutez la clé GPG du référentiel Docker officiel à votre système :
 ```
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
 ```
 
-Add the Docker repository to APT sources:
+Ajoutez le référentiel Docker aux sources APT :
 ```
 echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
 ```
 
-Update your existing list of packages again for the addition to be recognized:
+Mettez à jour à nouveau votre liste existante de packages pour que l'ajout soit reconnu :
 ```
 sudo apt update
 ```
 
-Make sure you are about to install from the Docker repo instead of the default Ubuntu repo:
+Assurez-vous que vous vous apprêtez à installer à partir du référentiel Docker plutôt que du référentiel Ubuntu par défaut :
 ```
 apt-cache policy docker-ce
 ```
 
-You’ll see output like this, although the version number for Docker may be different:
-```
+Vous verrez une sortie comme celle-ci, bien que le numéro de version pour Docker puisse être différent :
+```Output
 docker-ce:
   Installed: (none)
   Candidate: 5:26.0.0-1~ubuntu.22.04~jammy
@@ -68,18 +69,18 @@ docker-ce:
 ...
 ```
 
-install Docker:
+Installez Docker :
 ```
 sudo apt install docker-ce
 ```
 
-Check that Docker is running:
+Vérifiez que Docker fonctionne :
 ```
 sudo systemctl status docker
 ```
 
-The output should be similar to the following, showing that the service is active and running:
-``` Output
+La sortie devrait être similaire à ce qui suit, montrant que le service est actif et en cours d'exécution :
+```Output
 ● docker.service - Docker Application Container Engine
      Loaded: loaded (/lib/systemd/system/docker.service; enabled; vendor preset: enabled)
      Active: active (running) since Fri 2024-04-05 13:20:12 EDT; 1min 24s ago
@@ -94,52 +95,52 @@ TriggeredBy: ● docker.socket
 ...
 ```
 
-## Step 2 - installing Docker Compose
+## Étape 2 - Installation de Docker Compose
 
-Create a docker installation directory
+Créez un répertoire d'installation Docker Compose :
 ```
 mkdir -p ~/.docker/cli-plugins/
 ```
 
-Getting Docker Compose files
+Obtenez Docker Compose :
 ```
 curl -SL https://github.com/docker/compose/releases/download/v2.26.1/docker-compose-linux-x86_64 -o ~/.docker/cli-plugins/docker-compose
 ```
 
-Next, set the correct permissions so that the docker compose command is executable:
+Ensuite, définissez les permissions correctes pour que la commande docker compose soit exécutable :
 ```
 chmod +x ~/.docker/cli-plugins/docker-compose
 ```
 
-To verify that the installation was successful, you can run:
+Pour vérifier que l'installation a réussi, vous pouvez exécuter :
 ```
 docker compose version
 ```
 
 
-## Step 3 - Add our project
+## Étape 3 - Ajouter notre projet
 
 
-Start off by creating a new directory in your home folder:
+Commencez par créer un nouveau répertoire dans votre dossier personnel :
 ```
 mkdir ~/EvalueTonSavoir
 ```
 
-Then move into the directory:
+Puis déplacez-vous dans le répertoire :
 ```
 cd ~/EvalueTonSavoir
 ```
 
-create a `docker-compose.yaml` file from the github repository
+Créez un fichier `docker-compose.yaml` à partir du dépôt GitHub :
 ```
 curl -SL https://raw.githubusercontent.com/louis-antoine-etsmtl/EvalueTonSavoir/main/docker-compose.yaml -o docker-compose.yaml
 ```
 
-With the docker-compose.yml file in place, you can now execute Docker Compose to bring your environment up.
+Avec le fichier docker-compose.yml en place, vous pouvez maintenant exécuter Docker Compose pour démarrer votre environnement :
 ```
 sudo docker compose up -d
 ```
 
 ## Conclusion
 
-You now have EvalueTonSavoir running on your server!
+Félicitations ! Vous avez maintenant avec succès configuré et lancé EvalueTonSavoir sur votre serveur, prêt à être utilisé. 
