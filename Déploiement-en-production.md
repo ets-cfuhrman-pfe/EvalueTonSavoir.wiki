@@ -31,7 +31,7 @@ sudo apt update
 Ensuite, installez quelques packages prérequis qui permettent à apt d'utiliser des packages via HTTPS :
 > [!WARNING]
 > Si vous voyez l'erreur suivante, ARRÊTEZ. Contactez les STI pour résoudre le problème. \
-> Waiting for cache lock: Could not get lock /var/lib/dpkg/lock-frontend. It is held by process 10703 (apt)
+> `Waiting for cache lock: Could not get lock /var/lib/dpkg/lock-frontend. It is held by process 10703 (apt)`
 ```
 sudo apt install apt-transport-https ca-certificates curl software-properties-common
 ```
