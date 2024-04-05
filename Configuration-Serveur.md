@@ -132,7 +132,7 @@ cd ~/EvalueTonSavoir
 
 create a `docker-compose.yaml` file from the github repository
 ```
-curl -SL https://raw.githubusercontent.com/louis-antoine-etsmtl/EvalueTonSavoir/creation-image/docker-compose.yaml -o docker-compose.yaml
+curl -SL https://raw.githubusercontent.com/louis-antoine-etsmtl/EvalueTonSavoir/main/docker-compose.yaml -o docker-compose.yaml
 ```
 
 With the docker-compose.yml file in place, you can now execute Docker Compose to bring your environment up.
