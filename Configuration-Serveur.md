@@ -28,10 +28,9 @@ sudo apt update
 ```
 
 Next, install a few prerequisite packages which let apt use packages over HTTPS:
-
 > [!WARNING]
-> This seems to not be working
-> Waiting for cache lock: Could not get lock /var/lib/dpkg/lock-frontend. It is held by process 10703 (apt)... 134s
+> If you see the following error, STOP. Contact STI to fix the issue.
+> Waiting for cache lock: Could not get lock /var/lib/dpkg/lock-frontend. It is held by process 10703 (apt)
 ```
 sudo apt install apt-transport-https ca-certificates curl software-properties-common
 ```
@@ -60,7 +59,7 @@ You’ll see output like this, although the version number for Docker may be dif
 ```
 docker-ce:
   Installed: (none)
-  Candidate: 5:20.10.14~3-0~ubuntu-jammy
+  Candidate: 5:26.0.0-1~ubuntu.22.04~jammy
   Version table:
      5:26.0.0-1~ubuntu.22.04~jammy 500
         500 https://download.docker.com/linux/ubuntu jammy/stable amd64 Packages
@@ -70,10 +69,6 @@ docker-ce:
 ```
 
 install Docker:
-
-> [!WARNING]
-> This seems to not be working
-> Waiting for cache lock: Could not get lock /var/lib/dpkg/lock-frontend. It is held by process 10703 (apt)... 134s
 ```
 sudo apt install docker-ce
 ```
