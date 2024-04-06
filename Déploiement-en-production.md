@@ -144,6 +144,11 @@ Avec le fichier docker-compose.yml en place, vous pouvez maintenant exécuter Do
 sudo docker compose up -d
 ```
 
+Vérifiez que les services fonctionne :
+```
+sudo docker ps -a
+```
+
 ## Conclusion
 
 Félicitations ! Vous avez maintenant avec succès configuré et lancé EvalueTonSavoir sur votre serveur, prêt à être utilisé. 
