@@ -1,23 +1,25 @@
-## Options de Configuration Backend
+> [!NOTE]
+> Chaque projet contient un fichier `.env.example` fournissant des exemples de configuration. Assurez-vous de consulter ce fichier pour vous inspirer des paramètres nécessaires à votre configuration.
 
-_Remarque : Ce sont toutes les options de configuration. N'hésitez pas à ouvrir une PR si vous en voyez qui manquent._
+> [!NOTE]
+> Ce sont toutes les options de configuration. N'hésitez pas à ouvrir une PR si vous en voyez qui manquent.
+
+## Options de Configuration Backend
 
 | Variable d'Environnement | Description | Exemple | Optionnel |
 |---|---|---|---|
-| `PORT` | Le port sur lequel l'application fonctionne | 3001 | non facultatif |
-| `MONGO_URI` | La chaîne de connexion pour se connecter à la base de données mongodb | mongodb://localhost:27017/ma_base_de_donnees | non facultatif |
-| `MONGO_DATABASE` | Le nom souhaité pour la base de données | mon_application_db | non facultatif |
-| `EMAIL_SERVICE` | Le service utilisé pour les e-mails | gmail | non facultatif |
-| `SENDER_EMAIL` | L'adresse e-mail utilisée pour l'envoi | monadresse@gmail.com | non facultatif |
-| `EMAIL_PSW` | Le mot de passe de l'adresse e-mail | monmotdepasse | non facultatif |
-| `JWT_SECRET` | Le secret utilisé pour la gestion des JWT | monsecretJWT | non facultatif |
-| `FRONTEND_URL` | URL du frontend, y compris le port | http://localhost:3001 | non facultatif |
+| `PORT` | Le port sur lequel l'application fonctionne | 4400 | non|
+| `MONGO_URI` | La chaîne de connexion pour se connecter à la base de données mongodb | mongodb://localhost:27017 | non|
+| `MONGO_DATABASE` | Le nom souhaité pour la base de données | evaluetonsavoir | non|
+| `EMAIL_SERVICE` | Le service utilisé pour les e-mails | gmail | non|
+| `SENDER_EMAIL` | L'adresse e-mail utilisée pour l'envoi | monadresse@gmail.com | non|
+| `EMAIL_PSW` | Le mot de passe de l'adresse e-mail | 'monmotdepasse' | non|
+| `JWT_SECRET` | Le secret utilisé pour la gestion des JWT | monsecretJWT | non|
+| `FRONTEND_URL` | URL du frontend, y compris le port | http://localhost:5173 | non|
 
 ## Options de Configuration Frontend
 
-_Remarque : Ce sont toutes les options de configuration. N'hésitez pas à ouvrir une PR si vous en voyez qui manquent._
-
 | Variable d'Environnement | Description | Exemple | Optionnel |
 |---|---|---|---|
-| `VITE_BACKEND_URL` | URL du backend, y compris le port | http://localhost:3000 | non facultatif |
-| `VITE_AZURE_BACKEND_URL` | URL du backend, y compris le port | http://azurebackend:4400 | non facultatif |
+| `VITE_BACKEND_URL` | URL du backend, y compris le port | http://localhost:4400 | non|
+| `VITE_AZURE_BACKEND_URL` | URL du backend, y compris le port | http://localhost:4400 | non|
