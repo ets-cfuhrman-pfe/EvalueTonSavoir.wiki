@@ -4,6 +4,8 @@
 
 - Ensuite, assurez-vous d'avoir accès à un serveur MongoDB de développement
 
+> Pour plus d'informations sur la base de données, veuillez consulter la documentation [[ici|Base-de-données]]
+
 - Cloner le projet avec la commande suivante : 
    ```
    git clone https://github.com/louis-antoine-etsmtl/EvalueTonSavoir.git
