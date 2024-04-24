@@ -1,4 +1,4 @@
-# KaTeX sur le projet
+# KaTeX
 
 KaTeX est le module qui s'occupe de formater les formules mathématiques selon la configuration donnée.
 
