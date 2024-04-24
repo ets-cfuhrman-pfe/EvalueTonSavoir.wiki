@@ -1,5 +1,5 @@
 # Type de base de données
-La base de données est une BD mongoDB
+La base de données est une mongoDB
 
 # Collections disponibles
 * Files : Ceci est la collection qui contient les différents quiz et leurs questions.
