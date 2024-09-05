@@ -9,7 +9,7 @@
 | Variable d'Environnement | Description | Exemple | Optionnel |
 |---|---|---|---|
 | `PORT` | Le port sur lequel l'application fonctionne | 4400 | non|
-| `MONGO_URI` | La chaîne de connexion pour se connecter à la base de données mongodb | mongodb://localhost:27017 | non|
+| `MONGO_URI` | La chaîne de connexion pour se connecter à la base de données mongodb | `mongodb://localhost:27017` or `mongodb://127.0.0.1:27017` (the former can cause trouble on Windows depending on hosts files) | non|
 | `MONGO_DATABASE` | Le nom souhaité pour la base de données | evaluetonsavoir | non|
 | `EMAIL_SERVICE` | Le service utilisé pour les e-mails | gmail | non|
 | `SENDER_EMAIL` | L'adresse e-mail utilisée pour l'envoi | monadresse@gmail.com | non|
