@@ -8,7 +8,7 @@
 
 - Cloner le projet avec la commande suivante : 
    ```
-   git clone https://github.com/louis-antoine-etsmtl/EvalueTonSavoir.git
+   git clone https://github.com/ets-cfuhrman-pfe/EvalueTonSavoir.git
    ```
 
 ## Étape 1 - démarrage du backend

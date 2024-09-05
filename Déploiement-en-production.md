@@ -133,7 +133,7 @@ cd ~/EvalueTonSavoir
 
 Créez un fichier `docker-compose.yaml` à partir du dépôt GitHub :
 ```
-curl -SL https://raw.githubusercontent.com/louis-antoine-etsmtl/EvalueTonSavoir/main/docker-compose.yaml -o docker-compose.yaml
+curl -SL https://raw.githubusercontent.com/ets-cfuhrman-pfe/EvalueTonSavoir/main/docker-compose.yaml -o docker-compose.yaml
 ```
 
 > [!NOTE]
