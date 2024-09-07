@@ -3,6 +3,10 @@
 
 Nous avons choisi d'exécuter cette application avec Docker car cela simplifie le processus de gestion des processus d'application.
 
+Voici un diagramme de déploiement expliquant comment les images Docker sont créées et déployées dans un serveur.
+
+![Déploiement des images Docker](https://cdn-0.plantuml.com/plantuml/svg/XP7DQeD04CVl-nI3TxtrKYI4ajZU15-WJ7JIBDaFsPqDX99twRlqnJfkBQqvM0_YElFxVx3Ro1WuMQFYMRiH0rg8V3Kaxw3xF75-82ZeWYPYHHmjcwh70juLo2EuFcBFK0o-FrCeUsz77wcwMbC0HfZFwgPcfLtUWrCwP8qyT-GO9ej4x5t4YzUXF0RlcDm0TQqjlj5cC-ar-ucwhO4758Txxkb_BlZ4bCAIwzhC_UP_rlmoP__JVlOi1ngDl-RseYCZxTrFWDVT0idzrfdcdfaZhY1TAuY4bRvrMMPNU0JlfjvMisho_s_bhitV6L7pHK5TLK89Kup96FZyW8SJ30aiidR5OgtPBuvTgxRI9rdp1G00)
+
 ## Prérequis
 
 Les STI nous a fourni un serveur avec les spécifications suivantes :
