@@ -99,6 +99,18 @@ TriggeredBy: ● docker.socket
 ...
 ```
 
+> [!NOTE]
+> Si Docker ne roule pas, p.ex. vous voyez :
+> ```
+> ○ docker.service - Docker Application Container Engine
+>      Loaded: loaded (/lib/systemd/system/docker.service; enabled; vendor preset: enabled)
+>      Active: inactive (dead)
+> ```
+> Vous devez démarrer Docker :
+> ```
+> sudo systemctl start docker
+> ```
+
 ## Étape 2 - Installation de Docker Compose
 
 Créez un répertoire d'installation Docker Compose :
