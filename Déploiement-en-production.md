@@ -1,11 +1,11 @@
 
 ## Introduction
 
-Nous avons choisi d'exécuter cette application avec Docker car cela simplifie le processus de gestion des processus d'application.
+Nous avons choisi d'exécuter les composantes de cette application avec Docker, car cela simplifie le processus de gestion des processus d'application.
 
-Voici un diagramme de déploiement expliquant comment les images Docker sont créées et déployées dans un serveur.
+Voici un diagramme de déploiement expliquant la relation des composantes et comment les images Docker sont créées et déployées dans un serveur.
 
-![Déploiement des images Docker](https://cdn-0.plantuml.com/plantuml/svg/XP7DQeD04CVl-nI3TxtrKYI4ajZU15-WJ7JIBDaFsPqDX99twRlqnJfkBQqvM0_YElFxVx3Ro1WuMQFYMRiH0rg8V3Kaxw3xF75-82ZeWYPYHHmjcwh70juLo2EuFcBFK0o-FrCeUsz77wcwMbC0HfZFwgPcfLtUWrCwP8qyT-GO9ej4x5t4YzUXF0RlcDm0TQqjlj5cC-ar-ucwhO4758Txxkb_BlZ4bCAIwzhC_UP_rlmoP__JVlOi1ngDl-RseYCZxTrFWDVT0idzrfdcdfaZhY1TAuY4bRvrMMPNU0JlfjvMisho_s_bhitV6L7pHK5TLK89Kup96FZyW8SJ30aiidR5OgtPBuvTgxRI9rdp1G00)
+![Déploiement en prooduction](https://www.plantuml.com/plantuml/svg/XLF1Rjf04BtlLuny2cfnJxqW2mM3QTFIK05g3Y52WtTYLjYxrkwQ14NyIw_zZlnOjMj30atemT9uTzwRcJTlBur5RQiYPsOjP8aQ2p1scnCOgqLwSfEgebIIf8Kd1X1ZkiwqgYJlgrpfAEehQL58qjqkZ4Isid5UqLk9LmLcrEr2xf8oJIJPZad52GBQO6um96iAcuSf1huKQYlkCRKGS9MkIRTz9uR2RP47W0QQVmPGqmnych-g4Pu606vTWOgiaWOtIkYsLfMbIi_bXSo4V6pTmV4WQ60oxhy3ljTAMf9yBYysmX9yWDcsf6cgHMbXGfZQj_Y6ISFtecTmohp4T5qJ9u-b9cC-mZVSeF7KhU1VqZZfxsU4KcaBlPzNYqaodRq-cuxxtvFPOjeRZPBwVCVgZwF59Hg2u8UIcHh4NhjuuDOtW7RRyJEsO-orlh2gbdv1BuEy8oz4aMYMxWLreDqvt5xPO-0m-I-m4UuO5pUuG_zVXFtQzFxAN4spRKvbhhQrkQ88KokKt7U-61n1cd9d875o0jcFTWOpT9WTOt42aTT-CO0EAEdcBeHbm_hSfqt6FlQTCUU2A0pTm1q8oYhFuVatV5u1hw10AsJ0XatAC66JSHrEndjThd4ZClGRAnGdBMakBsw4vEh1VEf9hfNWBM-DfLOFvl2kRhtPeLUMTrwctkAwzyjDK4TDmJvq85sXpfx_aEkhTA9eu6IWn8mCFD1oZmZ3xi72q74XU3U_47QFx0mTkA7brFdIiakIl2holm00 "Déploiement en production")
 
 ## Prérequis
 
@@ -15,6 +15,7 @@ Les STI nous a fourni un serveur avec les spécifications suivantes :
 - CPU : 4 cœurs
 - RAM : 8 Go
 - HDD : 100 Go
+- Certificat SSL
 
 Les STI ont déjà effectué la configuration initiale de la machine selon leurs normes de mise en place d'un serveur pour assurer la bonne maintenance et sécurité au sein de leur infrastructure. Cette configuration inclut un utilisateur non root.
 
