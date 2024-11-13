@@ -1,6 +1,7 @@
 # Bienvenue sur le wiki d'EvalueTonSavoir !
 
-EvalueTonSavoir est une plateforme open source et auto-hébergée qui poursuit le développement du code provenant de https://github.com/ETS-PFE004-Plateforme-sondage-minitest. Cette plateforme minimaliste est conçue comme un outil d'apprentissage et d'enseignement, offrant une solution simple et efficace pour la création de quiz utilisant le format GIFT, similaire à Moodle.
+EvalueTonSavoir est une plateforme open source et auto-hébergée qui poursuit le développement du code provenant de https://github.com/louis-antoine-etsmtl/ETS-PFE042-EvalueTonSavoir-Frontend et initialement de https://github.com/ETS-PFE004-Plateforme-sondage-minitest. 
+Cette plateforme minimaliste est conçue comme un outil d'apprentissage et d'enseignement, offrant une solution simple et efficace pour la création de quiz utilisant le format GIFT, similaire à Moodle.
 
 ## Liens rapides
 
