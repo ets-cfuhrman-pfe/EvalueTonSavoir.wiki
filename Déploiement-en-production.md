@@ -166,6 +166,32 @@ Vérifiez que les services fonctionne :
 sudo docker ps -a
 ```
 
+## Commandes utiles
+
+### Arrêter puis démarrer les images
+
+```
+sudo docker compose down
+```
+
+```
+sudo docker compose up -d
+```
+
+### Voir la liste des images
+
+```
+sudo docker ps
+```
+
+### Forcer la mise à jour des images
+
+`docker-compose.yaml` a un service `watchtower-once` qui permet de chercher la dernière version des images (utile si on a créé une nouvelle image et on veut que ce soit déployée tout de suite). Sachez que cette commande va interrompre les connexions en cours.
+
+```
+sudo docker compose up watchtower-once
+```
+
 ## Conclusion
 
 Félicitations ! Vous avez maintenant avec succès configuré et lancé EvalueTonSavoir sur votre serveur, prêt à être utilisé. 
