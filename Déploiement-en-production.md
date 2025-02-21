@@ -21,7 +21,9 @@ Les STI ont déjà effectué la configuration initiale de la machine selon leurs
 
 Vous aurez également besoin d'un compte Docker Hub, ou vous pouvez simplement créer une PR sur le projet principal et elle sera déployée automatiquement.
 
-## Étape 1 - Installation de Docker
+## Nouvelle installation
+
+### Étape 1 - Installation de Docker
 
 Connectez-vous avec les informations d'identification de l'ETS :
 ```
@@ -112,7 +114,7 @@ TriggeredBy: ● docker.socket
 > sudo systemctl start docker
 > ```
 
-## Étape 2 - Installation de Docker Compose
+### Étape 2 - Installation de Docker Compose
 
 Créez un répertoire d'installation Docker Compose :
 ```
@@ -135,7 +137,7 @@ docker compose version
 ```
 
 
-## Étape 3 - Ajouter notre projet
+### Étape 3 - Ajouter notre projet
 
 
 Commencez par créer un nouveau répertoire dans votre dossier personnel :
@@ -166,17 +168,41 @@ Vérifiez que les services fonctionne :
 sudo docker ps -a
 ```
 
-## Commandes utiles
+## Mise à jour du projet
 
-### Arrêter puis démarrer les images
+
+### Étape 1 - Arrêter les images Docker
 
 ```
 sudo docker compose down
 ```
 
+### Étape 2 - Forcer la mise à jour des images
+
+`docker-compose.yaml` a un service `watchtower-once` qui permet de chercher la dernière version des images (utile si on a créé une nouvelle image et on veut que ce soit déployée tout de suite). Sachez que cette commande va interrompre les connexions en cours.
+
+```
+sudo docker compose up watchtower-once
+```
+> [!NOTE]
+> Changement au niveau de l'authentification SSO
+> Il faut s'assurer dans le docker-compose de pointer la config auth au bon endroit:
+> Service backend sous volumes:
+> 
+> ```
+> backend:
+>  ...
+>  volumes:
+>    - ./[path in evalsa server]:/usr/src/app/serveur/config/auth_config.json
+   
+
+### Étape 3 - Démarrer les images
+
 ```
 sudo docker compose up -d
 ```
+
+## Commandes utiles
 
 ### Voir la liste des images
 
@@ -184,13 +210,6 @@ sudo docker compose up -d
 sudo docker ps
 ```
 
-### Forcer la mise à jour des images
-
-`docker-compose.yaml` a un service `watchtower-once` qui permet de chercher la dernière version des images (utile si on a créé une nouvelle image et on veut que ce soit déployée tout de suite). Sachez que cette commande va interrompre les connexions en cours.
-
-```
-sudo docker compose up watchtower-once
-```
 
 ## Conclusion
 
