@@ -186,7 +186,7 @@ sudo docker compose up watchtower-once
 ```
 > [!NOTE]
 > Changement au niveau de l'authentification SSO
-> Il faut s'assurer dans le docker-compose de pointer la config auth au bon endroit:
+> Il faut s'assurer dans le docker-compose de pointer la config auth au bon endroit.
 > Service backend sous volumes:
 > 
 > ```
