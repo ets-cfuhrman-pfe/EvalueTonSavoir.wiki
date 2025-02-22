@@ -21,7 +21,7 @@ Lors du démarrage du projet, la base de données est créée automatiquement.
 
 ## Étape 1
 
-On part le container mongo
+On démarre le container mongo
 ## Étape 2
 
 Au root du projet, on place le dossier backup (ex: mongo-backup)
