@@ -16,7 +16,7 @@ Les objectifs clés de cette itération sont les suivants:
 -   Démontrer un exemple d'affichage de pourcentage entre chaque question
 -   Démontrer la fonctionnalité d'avoir un code permanent pour les salles de quiz fonctionnel en production 
 -   Démontrer la fonctionnalité d'avoir un code QR pour accéder aux salles de quiz
--   Démontrer la gestion des images
+-   Démontrer une interface où l'enseignant peut voir les images hébergées sur evalsa
 
 
 
@@ -49,14 +49,12 @@ Les objectifs clés de cette itération sont les suivants:
 
 ## Critères d'évaluation
 
-> Une brève description de la façon d'évaluer si les objectifs (définis plus haut) de haut niveau ont été atteints.
-> Vos critères d'évaluation doivent être objectifs (aucun membre de l'équipe ne peut avoir une opinion divergente) et quantifiables (sauf pour ceux évalués par l'auxiliaire d'enseignement). En voici des exemples:
+-   Affichage des pourcentages par questions pendant un Quiz
+-   Une salle porte un code permanent personnalisable par le professeur
+-   Un étudiant peut se joindre à un Quiz à l'aide d'un code QR
+-   L'enseignant peut récupérer les images hébergées sur evalsa
+-   Couverture de test de 90% après les ajouts des nouvelles fonctionnalités
 
--   La branche main est fonctionnelle avec les changements de l'équipe précédente
--   Être capable d'exporter un Quiz en PDF sans avoir les rétroactions
--   Le bouton copier/coller fonctionne pour les templates de questions lors de la création d'un quiz
--   Être capable de consulter le taux de participation par questions 
-- Être capable d'ajouter un indice à une question
 
 ## Évaluation
 
@@ -78,4 +76,4 @@ Les objectifs clés de cette itération sont les suivants:
 
 ## Autres préoccupations et écarts
 
-L'intégration du SSO en production est plus compliqué
+à remplir
