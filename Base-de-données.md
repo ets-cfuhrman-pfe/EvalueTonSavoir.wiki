@@ -44,6 +44,6 @@ docker exec -it mongo mongoimport --db evaluetonsavoir --collection [collection_
 > On doit répèter la commande pour les différentes collections à importer
 > Ex: 
 >```
->docker exec -it mongo mongoimport --db evaluetonsavoir --collection files --file files.json --jsonArray
+>docker exec -it mongo mongoimport --db evaluetonsavoir --collection files --file /backup/files.json --jsonArray
 >```
 
