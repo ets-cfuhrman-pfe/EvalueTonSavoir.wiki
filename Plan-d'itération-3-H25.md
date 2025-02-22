@@ -53,7 +53,7 @@ Les objectifs clés de cette itération sont les suivants:
 -   Un étudiant peut se joindre à un Quiz à l'aide d'un code QR
 -   L'enseignant peut récupérer les images hébergées sur evalsa
 -   Couverture de test de 90% après les ajouts des nouvelles fonctionnalités
--   L'enseignant peut générer un lien pour partager un de ses quizs
+-   L'enseignant peut générer un lien pour partager un quiz
 -   L'enseignant peut créer un quiz et ses questions avec des champs pour remplir le GIFT, question par question
 
 
