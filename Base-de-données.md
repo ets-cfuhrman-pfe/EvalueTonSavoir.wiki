@@ -7,8 +7,10 @@ La base de données est une mongoDB
 * Images : C'est dans cette collection que sont stockées les images utilisées dans les quiz
 * Users : Cette collection est utilisée pour la gestion des utilisateurs
 
+
 # Information sur la création
 Lors du démarrage du projet, la base de données est créée automatiquement.
+
 
 # Import des collections dans Docker (local)
 
