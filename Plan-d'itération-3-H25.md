@@ -42,11 +42,7 @@ Les objectifs clés de cette itération sont les suivants:
 ## Problèmes principaux rencontrés
 
 | Problème                                                                                                                               | Notes                                                                                                                                                                                                                                         |
-| -------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Merge de la fonctionnalité SSO |  Reporté à la prochaine itération       
-| Fonctionnalité déjà implémenté |  Copier-collé fonctionnait, problème de communication   
-| Gestion des tokens |  Dette technique au niveau de la gestion des tokens ce qui bloque notre avancement   
-| Accès au serveur de Production |  Nous avons pas accès au serveur de production, ce qui ralentit la mise en production de nos changements puisque nous dépendons sur Christopher                                      
+| -------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |                                   
 
 ## Critères d'évaluation
 
@@ -64,7 +60,7 @@ Les objectifs clés de cette itération sont les suivants:
 | Cible d'évaluation | Itération                                                                                                                          |
 | Date d'évaluation  | 2025/02/11                                                                                                                        |
 | Participants       | **Équipe** : Philippe Côté, Nouhaila Aater, Ana Lucia Munteanu, Kendrick Chan Hing Wah, Edwin Stanley Lopez Andino <br> **professeur** : Christopher Fuhrman et Alexandra Nemery |
-| État du projet     | 🟢                                                                                                                                 |
+| État du projet     |                                                                                                                                  |
 
 ### Éléments de travail: prévus vs réalisés
 
