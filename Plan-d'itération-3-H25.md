@@ -17,6 +17,8 @@ Les objectifs clés de cette itération sont les suivants:
 -   Démontrer la fonctionnalité d'avoir un code permanent pour les salles de quiz fonctionnel en production 
 -   Démontrer la fonctionnalité d'avoir un code QR pour accéder aux salles de quiz
 -   Démontrer une interface où l'enseignant peut voir les images hébergées sur evalsa
+-   Démontrer un partage de quiz en mode édition à l'aide d'un URL
+-   Démontrer la séparation des champs d'édition d'un quiz, question par question
 
 
 
@@ -51,6 +53,8 @@ Les objectifs clés de cette itération sont les suivants:
 -   Un étudiant peut se joindre à un Quiz à l'aide d'un code QR
 -   L'enseignant peut récupérer les images hébergées sur evalsa
 -   Couverture de test de 90% après les ajouts des nouvelles fonctionnalités
+-   L'enseignant peut générer un lien pour partager un de ses quizs
+-   L'enseignant peut créer un quiz et ses questions avec des champs pour remplir le GIFT, question par question
 
 
 ## Évaluation
