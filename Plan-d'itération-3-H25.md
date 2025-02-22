@@ -30,8 +30,9 @@ Les objectifs clés de cette itération sont les suivants:
 | Démontrer un exemple d'affichage de pourcentage entre chaque question |  1|                                                        3 | Kendrick            ||
 | Démontrer la fonctionnalité d'avoir un code permanent pour les salles de quiz fonctionnel en production |  1|                                                        4 | Nouhaila            ||
 | Démontrer la fonctionnalité d'avoir un code QR pour accéder aux salles de quiz |   2|                                      2| Nouhaila         |                                                 |
-| Maquette figma  |  2|                                                        2 | Ana            ||
-| Documentation|  2|                                                        2 | Ana            ||
+| Compléter les maquettes figma de l'itération précédente |  2|                                                        2 | Ana            ||
+| Rapport des tâches accomplis dans le rapport final |  2|                                                        2 | Ana            ||
+| Merge la documentation MKdocs de l'équipe précédente avec les changements du wiki github |  2|                                                        2 | Ana            ||
 | Création d'un quiz auquel les étudiants pourront répondre si l'application est jugée satisfaisante|  2|                                                        1 | Ana            ||
 | Amélioration du look and feel de l'application|  2|                                                        1 | Ana            ||
 | Partager un quiz en mode édition|  2|                                                        3 | Philippe            ||
