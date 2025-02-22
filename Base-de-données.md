@@ -9,3 +9,39 @@ La base de données est une mongoDB
 
 # Information sur la création
 Lors du démarrage du projet, la base de données est créée automatiquement.
+
+# Import des collections dans Docker (local)
+
+> [!NOTE]
+> Un dossier backup est nécessaire.
+> Un cleanup doit possiblement être fait pour le dossier backup pour seulement laisser les extensions [.json, .bson, .lock]
+
+
+## Étape 1
+
+On part le container mongo
+## Étape 2
+
+Au root du projet, on place le dossier backup (ex: mongo-backup)
+
+## Étape 3
+
+On copie la copie local vers le container
+```
+docker cp ./mongo-backup mongo:/backup
+```
+
+## Étape 4
+Charger la collection avec cette commande:
+
+```
+docker exec -it mongo mongoimport --db evaluetonsavoir --collection [collection_name] --file [path_to_collection_name.json] --jsonArray
+```
+
+> [!NOTE]
+> On doit répèter la commande pour les différentes collections à importer
+> Ex: 
+>```
+>docker exec -it mongo mongoimport --db evaluetonsavoir --collection files --file files.json --jsonArray
+>```
+
