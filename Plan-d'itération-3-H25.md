@@ -26,7 +26,7 @@ Les objectifs clés de cette itération sont les suivants:
 
 | Nom / Description              | Priorité | [Taille estimée (points)](#commentEstimer 'Comment estimer?') | Assigné à (nom) | Documents de référence                                                                          |
 | ------------------------------ | -------: | ------------------------------------------------------------: | --------------- | ----------------------------------------------------------------------------------------------- |
-|  Démontrer le SSO fonctionnel en production |        1 |                                                             4 | Edwin            ||
+|  Démontrer le SSO fonctionnel en production |        1 |                                                            5 | Edwin            ||
 |  Page admin- Gérer les rôles des utilisateurs (administrateurs, professeurs, étudiants).  |        3 |                                                             3 | Edwin            ||
 |Interface de gestion des images hébergé par l'enseignant        |   2|                                      3| Edwin         |   
 | Démontrer un exemple d'affichage de pourcentage entre chaque question |  1|                                                        3 | Kendrick            ||
