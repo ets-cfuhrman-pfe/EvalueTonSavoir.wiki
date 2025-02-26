@@ -19,6 +19,7 @@ Les objectifs clés de cette itération sont les suivants:
 -   Démontrer une interface où l'enseignant peut voir les images hébergées sur evalsa
 -   Démontrer un partage de quiz en mode édition à l'aide d'un URL
 -   Démontrer la séparation des champs d'édition d'un quiz, question par question
+-   Créer des des récits utilisateurs à partir des besoins des étudiants
 
 
 
