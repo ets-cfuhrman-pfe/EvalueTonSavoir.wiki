@@ -32,8 +32,8 @@ Les objectifs clés de cette itération sont les suivants:
 | Maquette figma pour modernisation de la page professeur |  2|                                                        1 | Ana            ||
 | Maquette figma du tableau des résultats en temps réel |  2|                                                        1 | Ana            ||
 | Fonction Quiz à PDF |   2|                                      2| Philippe         |                                                 |
-| Ajout d'indices aux questions          |   1|                                      1| Nouhaila         |   
-| Code permanent pour les salles          |   2|                                      1| Nouhaila         |                                                 |
+| Ajout d'indices aux questions          |   3|                                      2| Nouhaila         |   
+| Code permanent pour les salles          |   2|                                      2| Nouhaila         |                                                 |
 | Affichage d'un pourcentage de participation et de bonne réponse               |   3|                                      3| Kendrick    |                                                 |
 
 ## Problèmes principaux rencontrés
