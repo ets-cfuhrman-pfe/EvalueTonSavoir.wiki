@@ -42,7 +42,6 @@ Les objectifs clés de cette itération sont les suivants:
 | -------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Merge de la fonctionnalité SSO |  Reporté à la prochaine itération       
 | Fonctionnalité déjà implémenté |  Copier-collé fonctionnait, problème de communication   
-| Gestion des tokens |  Dette technique au niveau de la gestion des tokens ce qui bloque notre avancement   
 | Accès au serveur de Production |  Nous avons pas accès au serveur de production, ce qui ralentit la mise en production de nos changements puisque nous dépendons sur Christopher                                      
 
 ## Critères d'évaluation
