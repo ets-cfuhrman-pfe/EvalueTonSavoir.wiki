@@ -20,7 +20,7 @@ Les objectifs clés de cette itération sont les suivants:
 -   Démontrer un partage de quiz en mode édition à l'aide d'un URL
 -   Démontrer la séparation des champs d'édition d'un quiz, question par question
 -   Créer des récits utilisateurs à partir des besoins des étudiants
--   Créer le rapport du PFE
+-   Créer le rapport du PFE et commencer à documenté des problématiques et tâches accomplis
 
 
 
