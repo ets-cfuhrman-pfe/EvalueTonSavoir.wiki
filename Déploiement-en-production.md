@@ -183,16 +183,16 @@ sudo docker ps -a
 
 ### Étape 1 - Forcer la mise à jour des images
 
+> [!NOTE]
+> Idéalement on attends quelques mins avant de faire la commande pour l'update des images dans dockerhub
+> Les images doivent rouler pour faire cette commande
+
 `docker-compose.yaml` a un service `watchtower-once` qui permet de chercher la dernière version des images (utile si on a créé une nouvelle image et on veut que ce soit déployée tout de suite). Sachez que cette commande va interrompre les connexions en cours.
 
 ```
 sudo docker compose up watchtower-once
 ```
 
-> [!NOTE]
-> Idéalement on attends quelques mins avant de faire la commande pour l'update des images dans dockerhub
-> Les images doivent rouler pour faire cette commande
-> Il faut s'assurer dans le docker-compose de pointer la config auth au bon endroit.
 
 ### Lors de troubles
 
