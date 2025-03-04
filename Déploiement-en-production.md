@@ -169,21 +169,6 @@ sudo docker ps -a
 ```
 
 ## Mise à jour du projet
-
-
-### Étape 1 - Arrêter les images Docker
-
-```
-sudo docker compose down
-```
-
-### Étape 2 - Forcer la mise à jour des images
-
-`docker-compose.yaml` a un service `watchtower-once` qui permet de chercher la dernière version des images (utile si on a créé une nouvelle image et on veut que ce soit déployée tout de suite). Sachez que cette commande va interrompre les connexions en cours.
-
-```
-sudo docker compose up watchtower-once
-```
 > [!NOTE]
 > Changement au niveau de l'authentification SSO
 > Il faut s'assurer dans le docker-compose de pointer la config auth au bon endroit.
@@ -194,9 +179,34 @@ sudo docker compose up watchtower-once
 >  ...
 >  volumes:
 >    - ./[path in evalsa server]:/usr/src/app/serveur/config/auth_config.json
-   
 
-### Étape 3 - Démarrer les images
+
+### Étape 1 - Forcer la mise à jour des images
+
+`docker-compose.yaml` a un service `watchtower-once` qui permet de chercher la dernière version des images (utile si on a créé une nouvelle image et on veut que ce soit déployée tout de suite). Sachez que cette commande va interrompre les connexions en cours.
+
+```
+sudo docker compose up watchtower-once
+```
+
+> [!WARNING]
+> Si vous avez des problèmes avec docker il faut faire la commande:
+> ```
+> sudo systemctl restart docker
+> ```
+
+> [!NOTE]
+> Idéalement on attends quelques mins avant de faire la commande pour l'update des images dans dockerhub
+> Les images doivent rouler pour faire cette commande
+> Il faut s'assurer dans le docker-compose de pointer la config auth au bon endroit.
+
+### Lors de troubles
+### Étape 2 - Arrêter les images
+
+```
+sudo docker compose down
+```
+### Étape 2 - Démarrer les images
 
 ```
 sudo docker compose up -d
@@ -215,7 +225,7 @@ sudo docker ps
 ```
 sudo systemctl restart docker
 ```
-1-on peut les stopper ensuite les partir et faire watchtower,2-les images doivent rouler pour faire watchtower once donner quelques mins pour le update des images dans dockerhub
+
 ## Conclusion
 
 Félicitations ! Vous avez maintenant avec succès configuré et lancé EvalueTonSavoir sur votre serveur, prêt à être utilisé. 
