@@ -215,7 +215,7 @@ sudo docker ps
 ```
 sudo systemctl restart docker
 ```
-les images doivent rouler pour faire watchtower once
+les images doivent rouler pour faire watchtower once donner quelques mins pour le update des images dans dockerhub
 ## Conclusion
 
 Félicitations ! Vous avez maintenant avec succès configuré et lancé EvalueTonSavoir sur votre serveur, prêt à être utilisé. 
