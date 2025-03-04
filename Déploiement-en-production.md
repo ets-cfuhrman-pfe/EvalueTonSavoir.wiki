@@ -189,18 +189,18 @@ sudo docker ps -a
 sudo docker compose up watchtower-once
 ```
 
-> [!WARNING]
-> Si vous avez des problèmes avec docker il faut faire la commande:
-> ```
-> sudo systemctl restart docker
-> ```
-
 > [!NOTE]
 > Idéalement on attends quelques mins avant de faire la commande pour l'update des images dans dockerhub
 > Les images doivent rouler pour faire cette commande
 > Il faut s'assurer dans le docker-compose de pointer la config auth au bon endroit.
 
 ### Lors de troubles
+
+> [!WARNING]
+> Si vous avez des problèmes avec docker il faut faire la commande:
+> ```
+> sudo systemctl restart docker
+> ```
 ### Étape 2 - Arrêter les images
 
 ```
