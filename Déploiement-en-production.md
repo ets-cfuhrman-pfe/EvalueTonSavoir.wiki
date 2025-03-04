@@ -210,7 +210,7 @@ sudo docker compose up -d
 sudo docker ps
 ```
 
-### Voir la liste des images
+### Redémarrer Docker
 
 ```
 sudo systemctl restart docker
