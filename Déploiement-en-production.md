@@ -212,7 +212,7 @@ sudo docker compose down
 sudo docker compose up -d
 ```
 
-## Commandes utiles
+## Informations et commandes utiles
 
 ### Voir la liste des images
 
@@ -225,6 +225,9 @@ sudo docker ps
 ```
 sudo systemctl restart docker
 ```
+
+Investigation de d'erreur possible pour SSO https
+![image](https://github.com/user-attachments/assets/baaa25e7-9f90-4c31-a896-807cdff8b33f)
 
 ## Conclusion
 
