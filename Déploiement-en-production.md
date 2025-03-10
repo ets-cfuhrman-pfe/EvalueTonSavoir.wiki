@@ -221,6 +221,14 @@ sudo docker compose up -d
 sudo docker ps
 ```
 
+### Affichage de log (journal) d'un conteneur 
+
+```
+sudo docker logs -f <nom-image>
+```
+
+Le `<nom-image>` correspond à `backend`, `frontend`, `mongo`, etc.
+
 ### Redémarrer Docker
 
 ```
