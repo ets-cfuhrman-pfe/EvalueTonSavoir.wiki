@@ -46,7 +46,7 @@ Les objectifs clés de cette itération sont les suivants:
 ## Problèmes principaux rencontrés
 
 | Problème                                                                                                                               | Notes                                                                                                                                                                                                                                         |
-| -------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |                                   
+| ------------yo------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |                                   
 
 ## Critères d'évaluation
 
@@ -56,7 +56,7 @@ Les objectifs clés de cette itération sont les suivants:
 -   L'enseignant peut récupérer les images hébergées sur evalsa
 -   Couverture de test de 90% après les ajouts des nouvelles fonctionnalités
 -   L'enseignant peut générer un lien pour partager un quiz
--   L'enseignant peut créer un quiz et ses questions avec des champs pour remplir le GIFT, question par question
+-   L'enseignant peut créer un quiz en chaque question dans leur champs d'éditions
 
 
 ## Évaluation
