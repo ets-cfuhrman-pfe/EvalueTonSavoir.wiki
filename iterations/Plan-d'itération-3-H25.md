@@ -46,7 +46,10 @@ Les objectifs clés de cette itération sont les suivants:
 ## Problèmes principaux rencontrés
 
 | Problème                                                                                                                               | Notes                                                                                                                                                                                                                                     |
-| ----- | ----- |                                   
+| ----- | ----- |  
+| Attente environnement de test | L'environnement de test est nécessaires pour plusieurs gros changements sans mettre en périls l'environnement de production actuellement utilisé par les professeurs
+| Merge de MKdocs et tests | Le merge manque de tests et est un gros merge qui peut mettre en péril l'environnement de production
+| Compréhension du problème de Latex | Pas eu de réunion pour comprendre et mettre en place un vrai récits d'utilisateur avec conditions pour le problème de la synthaxe du Latex et Katex dans la synthaxe du GIFT |                                 
 
 ## Critères d'évaluation
 
