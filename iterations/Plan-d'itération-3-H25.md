@@ -73,13 +73,12 @@ Les objectifs clés de cette itération sont les suivants:
 
 ### Éléments de travail: prévus vs réalisés
 
-à remplir
-
+- Tout les objectifs prévus ont été réalisés
 
 ### Évaluation par rapport aux résultats selon les critères d'évaluation
 
-à remplir
+- Les critères d'évaluation ont été remplis correctement en plus d'avoir une rétroaction positive des enseignants
 
 ## Autres préoccupations et écarts
 
-à remplir
+- Le manque de test de performance, Geneviève rencontre des problèmes de connexion au quiz quand elle démarre plusieurs quizs.
