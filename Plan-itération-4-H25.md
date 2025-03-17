@@ -51,7 +51,7 @@ Les objectifs clés de cette itération sont les suivants:
 | Améliorer la page admin en changeant les métriques + métriques nouveaux utilisateurs |        1 |                                                            1 | Edwin ||
 | Augmenter la couverture total des tests à 75% ou plus |        1 |                                                            3 | Edwin ||
 | Améliorer la page résultats rythme étudiant |        1 |                                                            1 | Kendrick ||
-| Améliorer la page résultats rythem enseignant |        1 |                                                            1 | Kendrick ||
+| Améliorer la page résultats rythme enseignant |        1 |                                                            1 | Kendrick ||
 | Rapport final du projet |        1 |                                                            1 | Phil, Ana, Nouhaila, Edwin, Kendrick ||
 
                                            
