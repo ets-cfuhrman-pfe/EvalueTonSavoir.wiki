@@ -41,6 +41,8 @@ Les objectifs clés de cette itération sont les suivants:
 | Création du fichier principal css du design system |        1 |                                                            1 | Ana||
 | Refactorisation de tous les styles dans l'application pour utiliser le fichier css principal uniquement |        1 |                                                            1 | Ana||
 | Implémenter le copier-coller du code QR en png |        1 |                                                            1 | Nouhaila ||
+| Look and feel |        1 |                                                            1 | Nouhaila ||
+
 | Implémenter un warning à toutes les supressions |        1 |                                                            1 | Edwin ||
 | Améliorer l'affichage de la gestion d'images |        1 |                                                            1 | Edwin ||
 | Ajouter l'option d'importer une image dans l'interface gestion image |        1 |                                                            1 | Edwin ||
