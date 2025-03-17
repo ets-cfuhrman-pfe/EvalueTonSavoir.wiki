@@ -49,7 +49,7 @@ Les objectifs clés de cette itération sont les suivants:
 | Améliorer l'affichage de la gestion d'images |        1 |                                                            1 | Edwin ||
 | Ajouter l'option d'importer une image dans l'interface gestion image |        1 |                                                            1 | Edwin ||
 | Améliorer la page admin en changeant les métriques + métriques nouveaux utilisateurs |        1 |                                                            1 | Edwin ||
-| Augmenter la couverture des tests à minimum 75% |        1 |                                                            1 | Edwin ||
+| Augmenter la couverture des tests à 75% ou plus |        1 |                                                            1 | Edwin ||
 | Améliorer la page résultats rythme étudiant |        1 |                                                            1 | Kendrick ||
 | Améliorer la page résultats rythem enseignant |        1 |                                                            1 | Kendrick ||
 | Rapport final du projet |        1 |                                                            1 | Phil, Ana, Nouhaila, Edwin, Kendrick ||
@@ -69,7 +69,7 @@ Les objectifs clés de cette itération sont les suivants:
 - Un professeur peut importer un Quiz en utilisant le GIFT venant d'un outil tierce comme Moodle
 - Un professeur peut copier-coller le code QR dans son presse-papiers en utilisant un bouton simple
 - Une palette de couleur défini arbore les couleurs de l'application
-- La couverture des tests unitaires au niveau backend est à, ou plus, de 75%
+- La couverture des tests unitaires au niveau backend est à 75% ou plus
 
 
 ## Évaluation
