@@ -50,7 +50,6 @@ Les objectifs clés de cette itération sont les suivants:
 | Ajouter l'option d'importer une image dans l'interface gestion image |        1 |                                                            1 | Edwin ||
 | Améliorer la page admin en changeant les métriques + métriques nouveaux utilisateurs |        1 |                                                            1 | Edwin ||
 
-| Augmenter la couverture des tests à minimum 75% |        1 |                                                            1 | Edwin ||
 | Améliorer la page résultats rythme étudiant |        1 |                                                            1 | Kendrick ||
 | Améliorer la page résultats rythem enseignant |        1 |                                                            1 | Kendrick ||
 | Rapport final du projet |        1 |                                                            1 | Phil, Ana, Nouhaila, Edwin, Kendrick ||
