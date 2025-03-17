@@ -16,6 +16,7 @@ Les objectifs clés de cette itération sont les suivants:
 -   Démontrer un exemple d'affichage de pourcentage entre chaque question
 -   Démontrer la fonctionnalité d'avoir un code permanent pour les salles de quiz fonctionnel en production 
 -   Démontrer la fonctionnalité d'avoir un code QR pour accéder aux salles de quiz
+-   Démontrer page admin
 -   Démontrer une interface où l'enseignant peut voir les images hébergées sur evalsa
 -   Démontrer un partage de quiz en mode édition à l'aide d'un URL
 -   Démontrer la séparation des champs d'édition d'un quiz, question par question
