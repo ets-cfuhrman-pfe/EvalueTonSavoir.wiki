@@ -14,23 +14,26 @@ Les objectifs clés de cette itération sont les suivants:
 - Démontrer l'amélioration de la page d'édition d'un Quiz
 - Démontrer un menu déroulant pour le choix des questions dans la page d'édition
 - Démontrer l'importation d'un quiz à l'aide d'un fichier GIFT
+- Démontrer la suppresion du partage par courriel
 - Démontrer l'amélioration de l'interface de la gestion d'image 
 - Démontrer l'amélioration visuelle de la page d'administrateur
+- Démontrer la filtration des colonnes dans la page d'administration ( ordre alphabétique, chronologique )
 - Démontrer le copier-coller du code QR à l'aide d'un bouton simple
 - Démontrer l'amélioration la page des résultats d'un quiz
+- Nettoyer la codebase en enlevant les commentaires inutiles et les console.log() oublié
+- Créer un fichier pour uniformisé le .css de l'application
 - Démontrer l'homogénéisation visuelle du projet, d'après les rétroactions
+- Faire une maquette pour chaque page de l'application
+
 
 ## Affectations d'éléments de travail
 
 | Nom / Description              | Priorité | [Taille estimée (points)](#commentEstimer 'Comment estimer?') | Assigné à (nom) | Documents de référence                                                                          |
 | ------------------------------ | -------: | ------------------------------------------------------------: | --------------- | ----------------------------------------------------------------------------------------------- |
-|  Démontrer le SSO fonctionnel en production |        1 |                                                            5 | Edwin            ||
-
-backlog:
-Enlevé le partage par courriel
-Scrolling de la prévisualisation et edition des questions en même temps
-Sticky button enregistré et quitter
-Ajout d'un menu
+| Défilement de la prévisualisation et édition des questions en même temps |        1 |                                                            1 | Phil            ||
+| Implémentation de sticky button enregistrer et quitter |        1 |                                                            1 | Phil ||
+| Ajout d'un menu défilant pour copier les types de question copié |        1 |                                                            1 | Ana||
+| Implémenté le copier-coller du code QR en png |        1 |                                                            1 | Nouhaila ||
 
 ## Problèmes principaux rencontrés
 
@@ -39,7 +42,12 @@ Ajout d'un menu
 
 ## Critères d'évaluation
 
-- 
+- Les professeurs sont satisfait de l'apparence de l'application
+- L'interface gestion des images est convivial et offre une bonne lisibilité
+- L'administrateur peut avoir facilement une vue globale de l'état d'evalsa et du volume d'utilisation
+- Un professeur peut importer un Quiz en utilisant le GIFT venant d'un outil tierce comme Moodle
+- Un professeur peut copier-coller le code QR dans son presse-papiers en utilisant un bouton simple
+- Une palette de couleur défini arbore les couleurs de l'application
 
 
 ## Évaluation
