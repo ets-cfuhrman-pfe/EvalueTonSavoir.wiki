@@ -33,7 +33,23 @@ Les objectifs clés de cette itération sont les suivants:
 | Défilement de la prévisualisation et édition des questions en même temps |        1 |                                                            1 | Phil            ||
 | Implémentation de sticky button enregistrer et quitter |        1 |                                                            1 | Phil ||
 | Ajout d'un menu défilant pour copier les types de question copié |        1 |                                                            1 | Ana||
-| Implémenté le copier-coller du code QR en png |        1 |                                                            1 | Nouhaila ||
+| Maquette de la page admin |        1 |                                                            1 | Ana||
+| Maquette de la page affichage rythme étudiant |        1 |                                                            1 | Ana||
+| Maquette de la page affichage rythme enseignant |        1 |                                                            1 | Ana||
+| Maquette de la page enseignant |        1 |                                                            1 | Ana||
+| Maquette de la page étudiant |        1 |                                                            1 | Ana||
+| Création du fichier principal css du design system |        1 |                                                            1 | Ana||
+| Refactorisation de tous les styles dans l'application pour utiliser le fichier css principal uniquement |        1 |                                                            1 | Ana||
+| Implémenter le copier-coller du code QR en png |        1 |                                                            1 | Nouhaila ||
+| Implémenter un warning à toutes les supressions |        1 |                                                            1 | Edwin ||
+| Améliorer l'affichage de la gestion d'images |        1 |                                                            1 | Edwin ||
+| Ajouter l'option d'importer une image dans l'interface gestion image |        1 |                                                            1 | Edwin ||
+| Améliorer la page admin en changeant les métriques + métriques nouveaux utilisateurs |        1 |                                                            1 | Edwin ||
+| Améliorer la page résultats rythme étudiant |        1 |                                                            1 | Kendrick ||
+| Améliorer la page résultats rythem enseignant |        1 |                                                            1 | Kendrick ||
+| Rapport final du projet |        1 |                                                            1 | Phil, Ana, Nouhaila, Edwin, Kendrick ||
+
+                                           
 
 ## Problèmes principaux rencontrés
 
