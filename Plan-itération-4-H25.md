@@ -25,6 +25,7 @@ Les objectifs clés de cette itération sont les suivants:
 - Créer un fichier pour uniformisé le .css de l'application
 - Démontrer l'homogénéisation visuelle du projet, d'après les rétroactions
 - Faire une maquette pour chaque page de l'application
+- Augmenter la couverture des tests unitaires à 75% ou plus au niveau backend
 
 
 ## Affectations d'éléments de travail
@@ -67,6 +68,7 @@ Les objectifs clés de cette itération sont les suivants:
 - Un professeur peut importer un Quiz en utilisant le GIFT venant d'un outil tierce comme Moodle
 - Un professeur peut copier-coller le code QR dans son presse-papiers en utilisant un bouton simple
 - Une palette de couleur défini arbore les couleurs de l'application
+- La couverture des tests unitaires au niveau backend est à, ou plus, de 75%
 
 
 ## Évaluation
