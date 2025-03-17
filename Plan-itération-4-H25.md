@@ -5,7 +5,8 @@
 | Étape jalon                                       | Date       |
 | :------------------------------------------------ | :--------- |
 | Début de l'itération                              | 2025/03/18 |
-| Fin de l'itération                                | 2025/04/07 |
+| Démo de l'itération et présentation des user cases                                | 2025/04/07 |
+| Fin de l'itération                                | 2025/04/08 |
 
 ## Objectifs clés
 
