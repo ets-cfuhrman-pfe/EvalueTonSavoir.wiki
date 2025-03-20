@@ -63,7 +63,6 @@ Les objectifs clés de cette itération sont les suivants:
 - Un professeur peut importer un Quiz en utilisant le GIFT venant d'un outil tierce comme Moodle
 - Un professeur peut copier-coller le code QR dans son presse-papiers en utilisant un bouton simple
 - Une palette de couleur défini arbore les couleurs de l'application
-- La couverture de tout les tests unitaires au niveau backend est à 75% ou plus
 
 
 ## Évaluation
