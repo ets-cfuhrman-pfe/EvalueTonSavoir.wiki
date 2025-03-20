@@ -15,7 +15,7 @@ Les objectifs clés de cette itération sont les suivants:
 - Démontrer l’amélioration de la page d’édition d’un quiz en ajoutant une fonctionnalité de prévisualisation, permettant de visualiser le quiz avant sa publication pour une meilleure précision et expérience utilisateur.
 Exemple :
 ![image](https://github.com/user-attachments/assets/bc3faba7-fb93-464f-82ab-a3d8096b6996)
-- Démontrer un menu déroulant pour le choix des modèles des questions dans la page d'édition
+- Intégrer un menu déroulant dans la page d’édition pour faciliter le choix des modèles de questions, améliorant ainsi l’ergonomie et l’efficacité de la création de quiz.
 - Démontrer l'importation d'un quiz à l'aide d'un fichier GIFT
 - Supprimer la fonctionnalité de partage par courriel
 - Démontrer l'amélioration de l'interface de gestion des images en remplaçant la table par une galerie, offrant ainsi une meilleure résolution et une expérience utilisateur plus fluide.
