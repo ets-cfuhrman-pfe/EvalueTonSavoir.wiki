@@ -12,7 +12,9 @@
 
 Les objectifs clés de cette itération sont les suivants:
 
-- Démontrer l'amélioration de la page d'édition d'un Quiz 
+- Démontrer l'amélioration de la page d'édition d'un Quiz en ajoutant une page de Preview.
+Exemple :
+![image](https://github.com/user-attachments/assets/bc3faba7-fb93-464f-82ab-a3d8096b6996)
 - Démontrer un menu déroulant pour le choix des modèles des questions dans la page d'édition
 - Démontrer l'importation d'un quiz à l'aide d'un fichier GIFT
 - Supprimer la fonctionnalité de partage par courriel
