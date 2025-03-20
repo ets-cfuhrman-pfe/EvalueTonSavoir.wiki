@@ -12,21 +12,15 @@
 
 Les objectifs clés de cette itération sont les suivants:
 
-- Démontrer l'amélioration de la page d'édition d'un Quiz
-- Démontrer un menu déroulant pour le choix des questions dans la page d'édition
+- Démontrer l'amélioration de la page d'édition d'un Quiz 
+- Démontrer un menu déroulant pour le choix des modèles des questions dans la page d'édition
 - Démontrer l'importation d'un quiz à l'aide d'un fichier GIFT
-- Démontrer la suppresion du partage par courriel
-- Démontrer l'amélioration de l'interface de la gestion d'image 
-- Démontrer l'amélioration visuelle de la page d'administrateur
-- Démontrer la filtration des colonnes dans la page d'administration ( ordre alphabétique, chronologique )
+- Supprimer la fonctionnalité de partage par courriel
+- Démontrer l'amélioration de l'interface de la gestion d'image en remplacent la table par une galerie et permet une meilleure résolution de l'image
+- Démontrer l'amélioration visuelle de la page d'administrateur avec la filtration des colonnes ( ordre alphabétique, chronologique )
 - Démontrer le copier-coller du code QR à l'aide d'un bouton simple
 - Démontrer l'amélioration la page des résultats d'un quiz
-- Nettoyer la codebase en enlevant les commentaires inutiles et les console.log() oublié
-- Créer un fichier pour uniformisé le .css de l'application
-- Démontrer l'homogénéisation visuelle du projet, d'après les rétroactions
-- Faire une maquette pour chaque page de l'application
-- Augmenter la couverture total des tests unitaires à 75% ou plus au niveau backend
-
+- Normalisation des styles pour l'application en utilisant Bootstrap
 
 ## Affectations d'éléments de travail
 
