@@ -24,7 +24,7 @@ Exemple :
 - Démontrer le bouton 'Terminer' qui permet de fermer un quiz lancé
 - Démontrer l’amélioration des résultats d’un quiz en optimisant l’interface front-end et en ajoutant les options d'affichage et de masquage aux questions et au tableau de la page de gestion.
 - Assurer une cohérence visuelle et une meilleure maintenabilité de l'application en normalisant les styles grâce à l'utilisation de Bootstrap.
-- Démontrer des maquettes de l’application améliorées avec de meilleurs boutons, couleurs et autres éléments visuels afin d’optimiser l’expérience utilisateur et de rendre l’interface plus intuitive et attrayante
+- Démontrer l’application améliorée avec de meilleurs boutons, couleurs, icones et autres éléments visuels afin d’optimiser l’expérience utilisateur et de rendre l’interface plus intuitive et attrayante
 
 ## Affectations d'éléments de travail
 
