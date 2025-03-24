@@ -21,6 +21,7 @@ Exemple :
 - Démontrer l'amélioration de l'interface de gestion des images en remplaçant la table par une galerie, offrant ainsi une meilleure résolution et une expérience utilisateur plus fluide.
 - Démontrer l'amélioration visuelle de la page administrateur en intégrant un système de filtrage des colonnes, permettant un tri alphabétique et chronologique pour une meilleure organisation et accessibilité des données.
 - Démontrer le copier-coller du code QR à l'aide d'un bouton simple
+- Démontrer le bouton 'terminer' qui permet de terminer un quiz
 - Démontrer l’amélioration des résultats d’un quiz en optimisant l’interface front-end et en ajoutant les options d'affichage et de masquage aux questions et au tableau de la page de gestion.
 - Assurer une cohérence visuelle et une meilleure maintenabilité de l'application en normalisant les styles grâce à l'utilisation de Bootstrap.
 - Démontrer des maquettes de l’application améliorées avec de meilleurs boutons, couleurs et autres éléments visuels afin d’optimiser l’expérience utilisateur et de rendre l’interface plus intuitive et attrayante
@@ -41,7 +42,7 @@ Exemple :
 | Refactorisation de tous les styles dans l'application pour utiliser le fichier css principal uniquement |        1 |                                                          1 | Ana||
 | Implémenter le copier-coller du code QR en png |        1 |                                                            1 | Nouhaila ||
 | Look and feel |        1 |                                                            1 | Nouhaila ||
-| Refactorisation  |        1 |                                                            1 | Nouhaila ||
+| Ajout bouton terminer un Quiz |        1 |                                                            1 | Nouhaila ||
 | Implémenter un warning à toutes les supressions |        1 |                                                            1 | Edwin ||
 | Améliorer l'affichage de la gestion d'images |        1 |                                                            1 | Edwin ||
 | Ajouter l'option d'importer une image dans l'interface gestion image |        1 |                                                            1 | Edwin ||
