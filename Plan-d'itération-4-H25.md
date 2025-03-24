@@ -32,6 +32,7 @@ Exemple :
 | ------------------------------ | -------: | ------------------------------------------------------------: | --------------- | ----------------------------------------------------------------------------------------------- |
 | Défilement de la prévisualisation et édition des questions en même temps |        1 |                                                            1 | Phil            ||
 | Implémentation de sticky button enregistrer et quitter |        1 |                                                            1 | Phil ||
+| Suppression de la fonctionnalité de partage par courriel  |        2 |                                                            1 | Phil ||
 | Ajout d'un menu défilant pour copier les types de question copié |        1 |                                                            1 | Ana||
 | Maquette de la page admin |        1 |                                                            1 | Ana||
 | Maquette de la page affichage rythme étudiant |        1 |                                                            1 | Ana||
