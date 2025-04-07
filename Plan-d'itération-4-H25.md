@@ -16,10 +16,12 @@ Les objectifs clés de cette itération sont les suivants:
 Exemple :
 ![image](https://github.com/user-attachments/assets/bc3faba7-fb93-464f-82ab-a3d8096b6996)
 - Intégrer un menu déroulant dans la page d’édition pour faciliter le choix des modèles de questions, améliorant ainsi l’ergonomie et l’efficacité de la création de quiz.
+- Démontrer la fonctionnalité de réorganiser l'ordre des questions en mode édition
+- Démontrer la fonctionnalité de réduire/cacher une question
 - Démontrer l'importation d'un quiz à l'aide d'un fichier GIFT
 - Supprimer la fonctionnalité de partage par courriel
 - Démontrer l'amélioration de l'interface de gestion des images en remplaçant la table par une galerie, offrant ainsi une meilleure résolution et une expérience utilisateur plus fluide.
-- Démontrer l'amélioration visuelle de la page administrateur en intégrant un système de filtrage des colonnes, permettant un tri alphabétique et chronologique pour une meilleure organisation et accessibilité des données.
+- Démontrer l'amélioration visuelle de la page administrateur en intégrant un système de filtrage des colonnes, permettant un tri alphabétique et chronologique pour une la organisation et accessibilité des données.
 - Démontrer le copier-coller du code QR à l'aide d'un bouton simple
 - Démontrer le bouton 'Terminer' qui permet de fermer un quiz lancé
 - Démontrer l’amélioration des résultats d’un quiz en optimisant l’interface front-end et en ajoutant les options d'affichage et de masquage aux questions et au tableau de la page de gestion.
