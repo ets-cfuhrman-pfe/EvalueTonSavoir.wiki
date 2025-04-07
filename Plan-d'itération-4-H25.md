@@ -61,7 +61,7 @@ Exemple :
 | Problème                                                                                                                               | Notes                                                                                                                                                                                                                                     |
 | ----- | ----- |  
 | Retard pull-requests | Nous avons pris du retard dans les reviews des pull-requests. |    
-| Priorité des clients | L'esthétique de l'application n'est pas une priorité pour les clients. |                 
+| Priorité des clients | L'esthétique de l'application n'est pas une priorité pour les clients, les différents bogues de l'application sont plus importants et reviennent souvent dans les conversations. |                 
 
 ## Critères d'évaluation
 
