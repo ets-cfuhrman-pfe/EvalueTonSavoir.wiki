@@ -59,7 +59,8 @@ Exemple :
 ## Problèmes principaux rencontrés
 
 | Problème                                                                                                                               | Notes                                                                                                                                                                                                                                     |
-| ----- | ----- |                      
+| ----- | ----- |  
+| Retard pull-requests | Nous avons pris du retard dans les reviews des pull-requests. |                    
 
 ## Critères d'évaluation
 
