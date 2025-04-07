@@ -82,13 +82,13 @@ Exemple :
 
 ### Éléments de travail: prévus vs réalisés
 
-à remplir
+Tout ce qui était prévus a été realisés dans notre itération 4.
 
 
 ### Évaluation par rapport aux résultats selon les critères d'évaluation
 
-à remplir
+Top tier
 
 ## Autres préoccupations et écarts
 
-à remplir
+Les fonctionnalités montrés devrait être deployé en production, donc adressé les pull requests.
