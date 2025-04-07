@@ -60,7 +60,8 @@ Exemple :
 
 | Problème                                                                                                                               | Notes                                                                                                                                                                                                                                     |
 | ----- | ----- |  
-| Retard pull-requests | Nous avons pris du retard dans les reviews des pull-requests. |                    
+| Retard pull-requests | Nous avons pris du retard dans les reviews des pull-requests. |    
+| Priorité des clients | L'esthétique de l'application n'est pas une priorité pour les clients. |                 
 
 ## Critères d'évaluation
 
